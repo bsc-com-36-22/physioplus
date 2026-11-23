@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "744912526649",
+    "project_id": "physioplus-91332",
+    "storage_bucket": "physioplus-91332.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:744912526649:android:50ba7507f28fa933d79ce8",
+        "android_client_info": {
+          "package_name": "com.example.physioplus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB41LS1vdMt_OozBx_39pYuy0C6uO7PnQ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
